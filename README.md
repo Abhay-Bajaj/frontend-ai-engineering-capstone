@@ -1,6 +1,6 @@
 # Frontend AI Engineering Capstone
 
-This repository contains my work for the Frontend AI Engineering track.
+A capstone project building accessible, production-ready AI features for the web — combining React and TypeScript frontends with LLM-powered functionality, developed using AI-assisted engineering workflows. This repo tracks the design decisions, implementation, and testing behind that work.
 
 ## Goals
 
